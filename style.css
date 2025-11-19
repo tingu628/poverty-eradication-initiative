@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    line-height: 1.5;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url(images/12.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+body{
+    background-color: ivory;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    background-color: beige;
+    padding: 30px;
+    text-align: right;
+}
+nav a{
+    background-color: burlywood;
+    color: white;
+    margin: 10px;
+    justify-content: space-between;
+    text-decoration: none;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+nav a:hover{
+    color:rgb(10, 100, 100);
+}
+
+.welcome{
+    width: 80%;
+    text-align: center;
+    margin: 50px auto;
+}
+h1{
+    font-size: 35px;
+}
+p{
+    font-size: 20px;
+}
+.organisational{
+    width: 100%;
+    margin: 0 auto 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.organisational-item{
+    width: 33%;
+    background-color:aliceblue;
+    text-align: center;
+    padding: 20px;
+}
+.organisational-item img{
+    border-radius: 10px;
+    width:100%
+
+}
+.form{
+    text-align: center;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid ;
+}
+.country{
+    margin-top: 250px;
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+.country:hover{
+    color: aqua;
+}
+main:hover{
+  color: black;
+}
+.form input{
+    padding: 10px;
+    border-radius: 20px;
+}
+.btn{
+    border-radius: 5px;
+    margin-top: 3px;
+    background-color:whitesmoke;
+}
+.futer{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid;
+    text-align: center;
+    color:white;
+    background-color: black;
+}
+.form1 {
+    padding: 15px;
+}
+.form1 input, .form1 button {
+    padding: 12px;
+    border-radius: 12px;
+}
+@media (max-width: 450px) {
+    /* *{
+        background-color: rgb(207, 170, 170);
+    } */
+
+}

@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: sans-serif;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url(images/13\ \(2\).jpg);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+
+.text{
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+.right{
+    margin-top: 100px;
+   /* background:linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%,url(images/
+   background-position:center;
+   background-size:cover;
+   height:109vh*/
+}
+h1,p{
+    margin-top: 10px;
+    color: white;
+}
+h1{
+    font-size: 30px;
+}
+p{
+    font-size:24px ;
+}
+input,button{
+    display: block;
+    width: 70%;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+}
+button{
+    width: auto;
+    border-radius: 5px;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+    margin: 10px 10px 0 0;
+    padding: 20px;
+    border: 2px solid whitesmoke;
+    border-radius: 10px;
+}
+footer div{
+    margin-top: 20px 0 20px 0;
+}
+.fb:hover{
+    color: black;
+    background-color: blue;
+}
+.form-box{
+    width: 80%;
+    margin: 0 auto;
+}
